@@ -1,0 +1,179 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+
+    background-size:400% 400%;
+
+    animation:bgMove 15s infinite ease;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:25px;
+
+    color:white;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+h2{
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+.form-control,
+
+.form-select{
+
+    background:rgba(255,255,255,.15);
+
+    border:none;
+
+    color:white;
+
+    height:50px;
+
+}
+
+.form-control:focus,
+
+.form-select:focus{
+
+    background:rgba(255,255,255,.25);
+
+    color:white;
+
+    box-shadow:0 0 10px #38bdf8;
+
+}
+
+.form-control::placeholder{
+
+    color:#ddd;
+
+}
+
+.form-select option{
+
+    color:black;
+
+}
+
+.btn{
+
+    height:55px;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:linear-gradient(90deg,#06b6d4,#2563eb);
+
+    border:none;
+
+    transition:.4s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+
+}
+
+#prediction{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.alert{
+
+    border-radius:15px;
+
+}
+
+.spinner-border{
+
+    width:3rem;
+
+    height:3rem;
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+padding:20px;
+
+}
+
+h2{
+
+font-size:28px;
+
+}
+
+}
